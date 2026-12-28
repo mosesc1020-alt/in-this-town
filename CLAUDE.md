@@ -1,0 +1,1 @@
+Before starting any work here, read the Rules in the owner's private Claude doc "Agent rules and run log" (the link is in their saved preferences, or find it by title in their artifacts) and follow them; before finishing, add anything that failed, was redone or was corrected to its Run log.
